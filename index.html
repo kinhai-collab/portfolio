@@ -6,7 +6,7 @@
 <meta name="description" content="I lead AI strategy at Genentech and build the tools to back it up.">
 <meta name="color-scheme" content="light">
 <title>Kin Hai</title>
-<link rel="icon" href="profile-photo.png" type="image/png">
+<link rel="icon" href="favicon.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,400&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -154,7 +154,7 @@
     height: 34px;
     border-radius: 50%;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center center;
     border: 1.5px solid var(--rule);
   }
 
@@ -263,13 +263,17 @@
     min-height: 460px;
   }
 
-  .hero-photo img {
+  .hero-photo picture {
     position: absolute;
     inset: 0;
+    display: block;
+  }
+
+  .hero-photo img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center 30%;
   }
 
   /* ── SECTIONS ── */
@@ -323,6 +327,22 @@
   .section-dark h2 { color: var(--paper); }
 
   .about-copy { margin-top: 28px; }
+
+  .about-copy .prose {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .about-figure {
+    grid-column: 1;
+    margin: 32px 0 0;
+  }
+
+  .about-figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
 
   /* ── WHAT I BUILD ── */
   .build-head { margin-bottom: 32px; }
@@ -727,6 +747,12 @@
 
     .demo-strip { grid-template-columns: 1fr 1fr; }
     .shelf li { gap: 8px; }
+
+    .about-copy .prose,
+    .about-figure {
+      grid-column: auto;
+      grid-row: auto;
+    }
   }
 
   @media (max-width: 640px) {
@@ -738,7 +764,7 @@
     .hero-copy { padding: 36px 0 40px; }
     .hero { border-bottom: none; }
     .hero-copy { margin: 0 16px; padding-left: 0; padding-right: 0; }
-    .hero-photo { min-height: 360px; }
+    .hero-photo { min-height: 440px; }
 
     h1 { font-size: clamp(34px, 9vw, 46px); }
     .demo-strip { grid-template-columns: 1fr; }
@@ -761,7 +787,7 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="nav-mark" href="#top">
-      <img src="profile-photo.png" alt="" width="34" height="34">
+      <img src="headshot-nav.jpg" alt="" width="34" height="34">
       Kin <em>Hai</em>
     </a>
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
@@ -788,7 +814,10 @@
       <p class="lede">Yes, the strategy comes with working software. <em>I build AI that acts, not just answers.</em> That means apps that make enterprise data easier to trust at work, and, after hours (and some weekends, and a worrying number of lunch breaks), a Magic: The Gathering app, a dinner-planning app for friends, and a voice assistant that books your meetings while you drive. I write the requirements, then I make the thing exist.</p>
     </div>
     <div class="hero-photo">
-      <img src="profile-photo.png" alt="Portrait of Kin Hai" width="464" height="627">
+      <picture>
+        <source srcset="headshot.webp" type="image/webp">
+        <img src="headshot.jpg" alt="Smiling portrait of Kin Hai" width="1400" height="1936">
+      </picture>
     </div>
   </section>
 
@@ -801,6 +830,12 @@
           <p>Since March 2026 I've been Initiative Owner, AI Strategy &amp; Solutions at Genentech, where I lead AI strategy and build apps that make messy enterprise data and processes easier to trust. Outside work, I build what I wish existed: games, scheduling, assistants. I'm strongest at the part before the code: understanding who is hurting, writing the requirements precisely, then working with AI coding tools to get a real product in front of real people fast.</p>
           <p>I'm in San Jose. I'm happiest when a vague problem becomes a working app.</p>
         </div>
+        <figure class="about-figure">
+          <picture>
+            <source srcset="desk-building.webp" type="image/webp">
+            <img src="desk-building.jpg" alt="Kin Hai at a desk, looking at a phone with monitors behind." width="1000" height="1250" loading="lazy" decoding="async">
+          </picture>
+        </figure>
       </div>
     </div>
   </section>
