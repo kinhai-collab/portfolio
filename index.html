@@ -925,6 +925,35 @@
 
   .about-figure img { border-radius: 20px; box-shadow: var(--card-shadow); }
 
+  .about-personal {
+    margin-top: clamp(48px, 6vw, 80px);
+    padding-top: clamp(36px, 4vw, 56px);
+    border-top: 1px solid var(--divider);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(32px, 4vw, 64px);
+  }
+
+  .about-personal h3 {
+    font-family: var(--serif);
+    font-weight: 700;
+    font-size: clamp(26px, 2.2vw, 34px);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    color: var(--heading);
+    margin: 0 0 16px;
+    text-wrap: balance;
+  }
+
+  .about-personal p {
+    font-family: var(--sans);
+    font-size: 18px;
+    line-height: 1.7;
+    font-weight: 400;
+    color: var(--body);
+    margin: 0;
+  }
+
   /* cards */
   .build-card, .theses li, .demo-strip a {
     background: var(--card);
@@ -1059,6 +1088,7 @@
     .hero-photo picture { max-height: none; aspect-ratio: 4 / 4.4; }
     .hero-photo img { object-position: center 38%; }
     .build-feature .app-shots { min-height: 0; }
+    .about-personal { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
     .wrap, .header-inner, .footer-bar { width: min(1160px, calc(100% - 40px)); }
@@ -1068,6 +1098,9 @@
     .build-feature .app-shots { min-height: 0; padding: 12px 8px 8px; }
     .build-feature .app-shots-single picture { width: 64%; }
     .build-feature .app-shots-pair picture { width: 56%; }
+    .about-personal { grid-template-columns: 1fr; gap: 36px; }
+    .about-personal h3 { font-size: 26px; }
+    .about-personal p { font-size: 17px; }
   }
 
   /* ═══════ DIRECTION A: LIGHT / AIRY ═══════ */
@@ -1182,6 +1215,16 @@
             <img src="desk-building.jpg" alt="Kin Hai at a desk, looking at a phone with monitors behind." width="1000" height="1250" loading="lazy" decoding="async">
           </picture>
         </figure>
+      </div>
+      <div class="about-personal">
+        <article>
+          <h3>AI multiplies people. It doesn't replace them.</h3>
+          <p>AI is brilliant at speed and scale, but creativity, spark, and lived experience are still ours, and they're what define us. I see AI as the tool that gets us to our goals faster. That's why I love this work: I hunt down redundancy, streamline workflows, and keep asking how the experience can get better at every step.</p>
+        </article>
+        <article>
+          <h3>Always climbing.</h3>
+          <p>I believe we're either growing or slowly drifting, so I choose growth. I try to get a little better every day: more resilient, kinder, more steadfast, physically, mentally, and spiritually. Humility is part of the climb too. Sometimes one step back is how you get two or three steps forward. The photo up top is a pretty literal example.</p>
+        </article>
       </div>
     </div>
   </section>
