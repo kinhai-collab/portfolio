@@ -738,7 +738,13 @@
     color: #b7b3ab;
   }
 
-  .footer-bar a { color: var(--paper); }
+  .footer-bar p:last-child {
+    text-align: right;
+    line-height: 1.55;
+    max-width: 28rem;
+  }
+
+  .footer-bar a { color: var(--paper); white-space: nowrap; }
 
   .footer-bar a:hover { color: var(--accent-on-dark); }
 
@@ -818,6 +824,7 @@
     h1 { font-size: clamp(34px, 9vw, 46px); }
     .demo-strip { grid-template-columns: 1fr; }
     .footer-bar { flex-direction: column; align-items: flex-start; }
+    .footer-bar p:last-child { text-align: left; max-width: none; }
     .section { padding: 56px 0; }
   }
 
@@ -1206,7 +1213,7 @@
       <div class="section-intro about-copy">
         <h2 id="about-title">I'm a product manager who got tired of waiting for someone else to build it.</h2>
         <div class="prose">
-          <p>Since March 2026 I've been Initiative Owner, AI Strategy &amp; Solutions at Genentech, where I lead AI strategy and build apps that make messy enterprise data and processes easier to trust. Outside work, I build what I wish existed: games, scheduling, assistants. I'm strongest at the part before the code: understanding who is hurting, writing the requirements precisely, then working with AI coding tools to get a real product in front of real people fast.</p>
+          <p>Since March 2026 I've been Initiative Owner, AI Strategy &amp; Solutions at Genentech, where I lead AI strategy and build apps that make messy enterprise data and processes easier to trust. Outside work, I build what I wish existed: games, scheduling, assistants. I'm strongest at the part before the code: understanding who is hurting, writing the requirements precisely, then working with AI coding tools to get a real product in front of real people fast. I build with AI coding tools — I'm not a traditional hand-coder, but I understand the architecture and security well enough to judge what gets built and where a human has to check it.</p>
           <p>I'm in San Jose. I'm happiest when a vague problem becomes a working app.</p>
         </div>
         <figure class="about-figure">
@@ -1398,7 +1405,7 @@
 <footer class="section-dark">
   <div class="footer-bar">
     <p><strong>Kin Hai</strong></p>
-    <p><a href="mit-certificate.jpg">MIT AI/ML certificate</a></p>
+    <p>MBA · Master's in Big Data &amp; BI · <a href="mit-certificate.jpg">MIT AI/ML certificate</a></p>
   </div>
 </footer>
 
